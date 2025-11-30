@@ -1,0 +1,4 @@
+hashlibmaps
+sqlite3
+tkinter
+fpdf
